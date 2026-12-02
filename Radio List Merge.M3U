@@ -285,10 +285,7 @@ https://adaradio.kradionews.com/listen/adaradio/stream
 #EXTINF:-1 group-title="Mix Kalimantan Selatan" tvg-logo="",Radio KRadio FM Kandangan Banjarmasin
 https://live.kradionews.com/listen/kradio/stream
 
-#EXTINF:-1 group-title="Mix Kalimantan Selatan" tvg-logo="",Radio iSwara Banjarmasin
-https://stream.radiojar.com/qfqd2aw80k8uv
-
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",TSANIA BREBES Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",TSANIA BREBES
 https://a10.siar.us/listen/tsaniafm/radio.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Cahayu Cirebon
@@ -405,7 +402,7 @@ https://stream.beatradioid.com:8000/ever
 #EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Cahaya Hati 
 https://stream.beatradioid.com:8000/cahaya
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",WALISONGO GROBOGAN Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",WALISONGO GROBOGAN
 https://streaming.classynetradio.com:8100/walisongofm
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Prima Indramayu
@@ -579,9 +576,6 @@ https://stream.heartline.co.id:8443/heartline_tangerang
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",MEGASWARA BOGOR 
 https://server.adyadigitalteknologi.com:8010/stream/1/
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",ISWARA Jakarta
-https://n0a.radiojar.com/4ywdgup3bnzuv
-
 #EXTINF:-1 group-title="Mix Banten" tvg-logo="",RRI PRO 2 BANTEN 
 https://stream-node0.rri.co.id/streaming/36/9036/rribantenpro2.mp3
 
@@ -648,10 +642,10 @@ https://stream.tujuhcahaya.com/radio/8030/radio.mp3
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RASIKA USA Semarang
 https://svara-stream.radioddns.net/rasikafm_stereo
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RHEMA Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RHEMA Jateng
 https://live.rhemaradio.com/;&type=mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIKS 99 Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIKS 99 Jateng
 https://i.klikhost.com/9620/stream
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",PISS CIAMIS Jawa Barat - Priangan Timur
@@ -678,7 +672,7 @@ https://sc.dnafm.net/listen/dnafm/live
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio R-lisa FM Jepara
 https://a4.siar.us/radio/8360/radio.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",SWADESI JEPARA Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",SWADESI JEPARA 
 https://stream.swadesifm.com/radio/8030/radio.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",SUARA JOMBANG
@@ -749,9 +743,6 @@ https://audiostreamserver.indonesiastreaming.com/ts3fm
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Rodja Majalengka FM
 https://radioislamindonesia.com/rodja-majalengka.mp3
-
-#EXTINF:-1 group-title="Mix Sulawesi Selatan" tvg-logo="",Radio iSwara Makasar
-https://stream.radiojar.com/seqmzfeu5k8uv
 
 #EXTINF:-1 group-title="Mix Sulawesi Selatan" tvg-logo="",Radio SB FM Makasar
 https://stream-154.zeno.fm/pb3pe7y994zuv?zs=JcgPbXKjS1uQrNFheNeftw
@@ -867,10 +858,10 @@ https://c4.siar.us:8950/stream
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio PAS FM Pati
 http://45.64.97.82:8886/;
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",PAS FM PATI Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",PAS FM PATI 
 https://ssg.streamingmurah.com:8886/mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",LPPL Radio Kota Batik Pekalongan Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",LPPL Radio Kota Batik Pekalongan 
 https://studio1.indostreamers.com:8010/stream/1/
 
 #EXTINF:-1 group-title="Mix Kalimantan Barat" tvg-logo="",Radio Sonora Pontianak
@@ -897,7 +888,7 @@ https://stream-node1.rri.co.id/streaming/41/9141/rrisambaspro1.mp3
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PRO Purwakarta
 https://ig.idstreamer.com:8020/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",POLARIS PURWODADI Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO POLARIS PURWODADI 
 https://i.klikhost.com/8160/stream
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio SBS Purwokerto
@@ -942,7 +933,7 @@ https://stream.pasopatiradio.com/kebumenfm
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Suara Salatiga FM Salatiga
 https://icecast.salatiga.go.id:8443/stream.ogg
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",ZENITH SALATIGA Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO ZENITH SALATIGA 
 https://i.klikhost.com/9616/stream
 
 #EXTINF:-1 group-title="Mix Kalimantan Timur" tvg-logo="",RRI PRO 1 Samarinda MW / AM
@@ -975,28 +966,25 @@ https://server.radioimeldafm.co.id/listen/imeldafm/imeldafm
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Mutiara Qur an AM Semarang
 https://radioislamindonesia.com/mutiaraquran.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",YASIKA SEMARANG Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",YASIKA SEMARANG 
 https://i.klikhost.com/9606/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",POP SEMARANG Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",POP SEMARANG 
 https://i.klikhost.com/9612/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 1 Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 1 
 https://stream-node0.rri.co.id/streaming/16/9016/rrisemarangpro1.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",MNC Trijaya FM Semarang Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio MNC Trijaya FM Semarang 
 https://proxy.rctiplus.com/?name=http://202.147.199.101:8000/;stream.nsv
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",iSwara FM Semarang Jateng–Jogja
-https://stream.radiojar.com/fr9zqhv80k8uv
-
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Elshinta Semarang Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Elshinta Semarang 
 https://stream-ssl.arenastreaming.com:8025/semarang
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Idola Semarang Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Idola Semarang 
 https://livestreaming.radioidola.com/live.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 2 Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 2 
 https://stream-node0.rri.co.id/streaming/16/9016/rrisemarangpro2.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Solo FM Surakarta
@@ -1164,9 +1152,6 @@ https://svara-stream.radioddns.net/surabaya_kotafm_
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",SUPER RADIO Surabaya
 https://void.idserverhost.com:8026/stream?type=.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",ISWARA SURABAYA
-https://n0c.radiojar.com/yg8ne2v80k8uv
-
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",MEDIA FM Surabaya
 https://streaming.radiomediafm.com:8400/;stream.mp3
 
@@ -1239,13 +1224,13 @@ https://i.klikhost.com/9032/;
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio JCC FM Wonosobo
 https://ssg.streamingmurah.com:9494/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",MANGGALA WONOSOBO Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO MANGGALA WONOSOBO 
 https://stream.zeno.fm/qlqif2557bouv
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",PESONA WONOSOBO Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PESONA WONOSOBO 
 https://i.klikhost.com/8234/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",PURNAMASIDI WONOSOBO Jateng–Jogja
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PURNAMASIDI WONOSOBO 
 https://ssg.streamingmurah.com:8084/stream
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Sonora Jogja
@@ -1253,9 +1238,6 @@ https://mediacp-sg2.arenastreaming.com:8002/stream
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Dengerin Musik Indonesia Jogja
 http://stream.denger.in:8888/;stream.mp3
-
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio iSwara Jogja
-https://stream.radiojar.com/hnf2cbv80k8uv
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio UNISI FM Jogja
 https://studio1.indostreamers.com:8002/stream/1/
@@ -1299,13 +1281,13 @@ https://proxy.rctiplus.com/?name=http://202.65.114.229:9980/;
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RRI PRO 2 YOGYAKARTA
 https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro2.mp3
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",PETRA Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO PETRA Yogyakarta
 https://petrafmjogja.ddns.net:8888/stream.aac
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",GERONIMO Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO GERONIMO Yogyakarta
 https://ig.idstreamer.com:8090//live
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",LOVE JOGJA
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO LOVE JOGJA
 https://ssg.streamingmurah.com:8143/stream
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO SWADESI Yogyakarta
@@ -1320,20 +1302,31 @@ https://secure.streaming.id/utyfmedari
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RRI PRO 1 YOGYAKARTA
 https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro1.mp3
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",MBS FM Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO MBS FM Yogyakarta
 https://proxy.rctiplus.com/?name=http://51.79.167.17:7000/airtime_128
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",MEGASWARA KULONPROGO Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO MEGASWARA KULONPROGO Yogyakarta
 https://server.adyadigitalteknologi.com:8010/6/;
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",PERSATUAN Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO PERSATUAN Yogyakarta
 https://proxy.rctiplus.com/?name=http://103.28.149.117:8088/stream
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",YASIKA FM Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO YASIKA FM Yogyakarta
 https://i.klikhost.com:9610/stream
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",POP JOGJA
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO POP JOGJA
 https://i.klikhost.com/9154/stream
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",GCD Yogyakarta
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO GCD Yogyakarta
 https://studio1.indostreamers.com:8014/stream/1/
+
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Semarang
+https://stream.radiojar.com/fr9zqhv80k8uv
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Jogja
+https://stream.radiojar.com/hnf2cbv80k8uv
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Makassar
+https://stream.radiojar.com/seqmzfeu5k8uv
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Banjarmasin
+https://stream.radiojar.com/qfqd2aw80k8uv
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Medan
+https://stream.radiojar.com/hkuevehswk8uv
