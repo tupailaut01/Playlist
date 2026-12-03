@@ -99,22 +99,22 @@ https://a3.alhastream.com:4000/radio
 #EXTINF:-1 group-title="Mix Bali" tvg-logo="",RRI Pro 1 Singaraja MW / AM Bali
 https://stream-node2.rri.co.id/streaming/40/9240/rrisingarajapro1.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Bercahaya (LPPL) Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Bercahaya (LPPL) Cilacap
 https://bercahayafm.my.id/listen/stream/live
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Utari 101 FM Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Utari 101 FM Cilacap
 https://s5.alhastream.com:8220/radio
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Yes FM Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Yes FM Cilacap
 https://stream-288.zeno.fm/vfckq3qrt5quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2ZmNrcTNxcnQ1cXV2IiwiaG9zdCI6InN0cmVhbS0yODguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjhNQUtZZXdtU2hDOEdaSi1STGFUNXciLCJpYXQiOjE3NzgxMTkzODQsImV4cCI6MTc3ODExOTQ0NH0.4goyyr7rucUcNP_OsfjS7bB_TeNneK0rWKksRkRX2dk
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Pasopati Majenang Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Pasopati Majenang Cilacap
 https://stream.pasopatiradio.com/pasopati
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Gita FM Kroya Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Gita FM Kroya Cilacap
 https://a3.siar.us:8200/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio eSKa FM Sidareja Cilacap 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio eSKa FM Sidareja Cilacap
 https://free.rcast.net/1034655
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Almanshuroh Cilacap
@@ -169,7 +169,7 @@ https://suaraindahfm.com:8443/live
 https://s1.gntr.net/listen/zora_radio/zora
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio MGT Bandung
-https://stream-n1.gntr.net/listen/mgtradio/mgtradio
+https://s1.gntr.net/listen/mgtradio/mgtradio
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PRFM Bandung
 https://sx.alhastream.com:8280/prfm
@@ -178,7 +178,7 @@ https://sx.alhastream.com:8280/prfm
 https://a7.alhastream.com:4000/radio
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio KLCBS Bandung
-https://streaming.klcbsofficial.com/listen/klcbs/klcbs
+https://streaming.klcbsofficial.com/listen/klcbs/klcbs-hd
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Ardan Bandung
 https://stream.rcs.revma.com/ugpyzu9n5k3vv
@@ -207,12 +207,6 @@ https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro2.mp3
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Tarbiyah Sunnah AM Bandung
 https://radioislamindonesia.com/tarbiyah.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",KLCBS Bandung
-https://streaming.klcbsofficial.com/listen/klcbs/klcbs-hd
-
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",MGT Bandung
-https://s1.gntr.net/listen/mgtradio/mgtradio
-
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",DAHLIA Bandung
 https://svara-stream.radioddns.net/bandung_dahliafm
 
@@ -236,9 +230,6 @@ https://i.klikhost.com/8330/;
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",URBAN Bandung
 https://a1.siar.us/listen/urbanradio/stream
-
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",K LITE Bandung
-http://svara-stream.radioddns.net/bandung_klitefm_acc
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",MUARA SUBANG Bandung
 https://ssg.streamingmurah.com:8008/;
@@ -297,109 +288,109 @@ https://broadcast.yufid.com/listen/radio_sunnah_cirebon/kitafm
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI Cirebon Pro 1 MW / AM
 https://stream-node2.rri.co.id/streaming/17/9317/rricirebonpro1.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara 2000s 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara 2000s
 https://mettaswara.com:8700//theonest
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Smooth 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Smooth
 https://mettaswara.com:8700//smooth
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Softrock 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Softrock
 https://mettaswara.com:8700//slowrock
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Relax 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Relax
 https://mettaswara.com:8700//metta
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara 2010s 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara 2010s
 https://mettaswara.com:8700//m2010
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Hits Song 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Hits Song
 https://mettaswara.com:8700/hits
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Love Song 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Love Song
 https://mettaswara.com:8700/love
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Dangdut 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Dangdut
 https://mettaswara.com:8700/d4d
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Campursari 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Campursari
 https://mettaswara.com:8700/cps
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Java 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Mettaswara Java
 https://mettaswara.com:8700//java
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Indo New Hits 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Indo New Hits
 https://stream.zeno.fm/wfvdc3mwtxhvv
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Lagu 2000an 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Lagu 2000an
 https://stream.zeno.fm/651fqrtbfphvv
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Smooth Song 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Radio Ninetysix Smooth Song
 https://stream.zeno.fm/3tzytm841xhvv
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Kanal Kenangan 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Kanal Kenangan
 https://stream-node2.rri.co.id/streaming/40/9340/memori.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Kanal Jazz 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Kanal Jazz
 https://stream-node2.rri.co.id/streaming/40/9340/jazz.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Voice of Indonesia 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI Voice of Indonesia
 https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",KANAL BEA CUKAI 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",KANAL BEA CUKAI
 https://stream01-ssl.arenastreaming.com:8057/stream
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",BEAT 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",BEAT
 https://stream.beatradioid.com:8000/stream
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",BHARATA 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",BHARATA
 https://c1.siar.us:8800/live
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beyond Gold 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beyond Gold
 https://mettaswara.com:8700/beyondgold
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beyond The Stars 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beyond The Stars
 https://mettaswara.com:8700/beyond
 
 #EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beyond Beyond Rest & Relax
 https://mettaswara.com:8700/gospel
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",LOKER MUSIK 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",LOKER MUSIK
 https://stream.lokermusik.com/listen/lokermusik/lokermusik
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI DANGDUT 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI DANGDUT
 https://stream-node2.rri.co.id/streaming/40/9340/dangdut.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI MANDARIN 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",RRI MANDARIN
 https://stream-node2.rri.co.id/streaming/40/9340/mandarin.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",MERAH PUTIH 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",MERAH PUTIH
 https://wms.klikhost.com:2000/8092/stream
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",SUARA SONETA 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",SUARA SONETA
 https://a2.siar.us/listen/suarasoneta/radio.mp3
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Classy Net Radio 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Classy Net Radio
 https://streaming.classynetradio.com/radio/8000/classySD
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Dangdut 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Dangdut
 https://stream.beatradioid.com:8000/dangdut
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Indo Nostalgia 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Indo Nostalgia
 https://stream.beatradioid.com:8000/indonos
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Koplo 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Koplo
 https://stream.beatradioid.com:8000/koplo
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Campursari 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Campursari
 https://stream.beatradioid.com:8000/cps
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Nusantara 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Nusantara
 https://stream.beatradioid.com:8000/nusantara
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Everlasting Hits 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Everlasting Hits
 https://stream.beatradioid.com:8000/ever
 
-#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Cahaya Hati 
+#EXTINF:-1 group-title="Radio Digital / Internet" tvg-logo="",Beat Radio Cahaya Hati
 https://stream.beatradioid.com:8000/cahaya
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",WALISONGO GROBOGAN
@@ -417,10 +408,10 @@ https://ssg.streamingmurah.com:8194/live
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",AIRMEN RADIO Jakarta
 https://void.idserverhost.com:8024/stream
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",THE ROCKIN LIFE JAKARTA
+#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio The Rockin Life Jakarta
 https://stream.radiojar.com/7csmg90fuqruv
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",GLOBAL RADIO Jakarta
+#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Global Jakarta
 https://proxy.rctiplus.com/?name=http://8.215.206.157:8006/;
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",CAMPURSARI FM Jakarta
@@ -432,10 +423,10 @@ https://s1.gntr.net/listen/padelcorner/padelstream
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",PAS FM Jakarta
 https://i.klikhost.com:8266/;
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 4 JAKARTA
+#EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 4 FM Jakarta
 http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Cosmopolitan FM 
+#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Cosmopolitan FM
 https://svara-stream.radioddns.net/voksradiojakarta1
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio V Jakarta
@@ -459,9 +450,6 @@ http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 3 FM Jakarta
 https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 4 FM Jakarta
-https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3
-
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 5 Jakarta
 https://stream-node1.rri.co.id/streaming/41/8941/chlima.mp3
 
@@ -480,14 +468,11 @@ https://stream01-ssl.arenastreaming.com:8043/live
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Z Jakarta
 https://svara-stream.radioddns.net/jakarta_z999fm_aac
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Global Jakarta
-https://proxy.rctiplus.com/?name=http://8.215.206.157:8006/
-
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Fourtyfive Jakarta
 https://a5.siar.us/listen/fourtyfiveradio/stream
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio DFM Jakarta
-https://i.klikhost.com/9000/stream
+http://i.klikhost.com/9000/stream
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio ARB Jakarta
 https://void.idserverhost.com/8018/stream
@@ -499,10 +484,7 @@ https://void.idserverhost.com:8016/;
 https://pu.klikhost.com/proxy/eljohn/stream
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Prambors Jakarta
-https://n03-us.rcs.revma.com/h77wwp48kxcwv?rj-ttl=5&rj-tok=AAABnuKVX7EAhZ9SuXp91kP_tA
-
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio The Rockin Life Jakarta
-https://n05.radiojar.com/7csmg90fuqruv?rj-ttl=5&rj-tok=AAABnz9SQhwALlZkpV19gUUzzA
+https://stream.rcs.revma.com/h77wwp48kxcwv
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Tebet Media Jakarta
 https://stream-ssl.arenastreaming.com:8066/stream
@@ -534,62 +516,56 @@ http://103.246.184.62:1935/noice_mustangfm/mustangfm/chunklist.m3u8
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",Radio Trijaya Jakarta
 http://202.147.199.101:8000/;
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Dakta Bekasi 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Dakta Bekasi
 https://play.urfan.id/?url=https://stream.urfan.id/dakta
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Bens FM Ciputat TangSel 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Bens FM Ciputat TangSel
 https://streaming.bensradio.com:8522/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Braya Bogor 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Braya Bogor
 https://live.brayaradio.com/listen/brayaradio/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Kisi FM Bogor 
-http://live.kisifm.com/kisifm
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Kisi FM Bogor
+https://live.kisifm.com/listen/kisifm/kisifm
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Star Tangerang 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Star Tangerang
 http://listen.staradio1073fm.net:8070/stream
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Smooth Tangerang 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Smooth Tangerang
 https://svara-stream.radioddns.net/jakarta_smoothfm_mp3
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio MANEUVER Cilegon 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio MANEUVER Cilegon
 https://servidor20-5.brlogic.com:7024/live
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Mandiri Cilegon 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Mandiri Cilegon
 https://i.klikhost.com:8116/stream
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio SAM Cilegon 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio SAM Cilegon
 https://i.klikhost.com:8076/stream
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Megaswara FM Serang 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",Radio Megaswara FM Serang
 https://server.adyadigitalteknologi.com:8010/2/;
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RODJA Bogor
 https://live2.radiorodja.com/rodja.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",ELGANGGA BEKASI 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",ELGANGGA BEKASI
 https://b.alhastream.com:5140/radio
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",HEARTLINE TANGERANG 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",HEARTLINE TANGERANG
 https://stream.heartline.co.id:8443/heartline_tangerang
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",MEGASWARA BOGOR 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",MEGASWARA BOGOR
 https://server.adyadigitalteknologi.com:8010/stream/1/
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",RRI PRO 2 BANTEN 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",RRI PRO 2 BANTEN
 https://stream-node0.rri.co.id/streaming/36/9036/rribantenpro2.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI PRO 1 BOGOR 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI PRO 1 BOGOR
 https://stream-node2.rri.co.id/streaming/19/9319/rribogorpro1.mp3
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",PRAMBORS Jakarta
-https://stream.rcs.revma.com/h77wwp48kxcwv
-
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",XCHANNEL SERANG 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",XCHANNEL SERANG
 https://stream.xradio.co.id/xchannelsrg
-
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",DFM JAKARTA
-http://i.klikhost.com/9000/stream
 
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",XCHANNEL JAKARTA
 https://stream.xradio.co.id/xchanneljkt
@@ -600,41 +576,32 @@ https://c2.siar.us/listen/mstrifm/live
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",MNC TRIJAYA Jakarta
 https://proxy.rctiplus.com/?name=http://8.215.206.157:8002/;
 
-#EXTINF:-1 group-title="Jakarta" tvg-logo="",RRI PRO 2 JAKARTA
-https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3
-
 #EXTINF:-1 group-title="Jakarta" tvg-logo="",CBB Jakarta
 https://stream01-ssl.arenastreaming.com:8056/live
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI PRO 2 BOGOR 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI PRO 2 BOGOR
 https://stream-node2.rri.co.id/streaming/19/9319/rribogorpro2.mp3
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",STAR FM TANGERANG 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",STAR FM TANGERANG
 https://listen.staradio1073fm.net/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",KISI FM BOGOR 
-https://live.kisifm.com/listen/kisifm/kisifm
-
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",XCHANNEL BEKASI 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",XCHANNEL BEKASI
 https://stream.xradio.co.id/xchannelbks
 
-#EXTINF:-1 group-title="Mix Banten" tvg-logo="",RRI PRO 1 BANTEN 
+#EXTINF:-1 group-title="Mix Banten" tvg-logo="",RRI PRO 1 BANTEN
 https://stream-node0.rri.co.id/streaming/36/9036/rribantenpro1.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",FAJRI FM BOGOR 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",FAJRI FM BOGOR
 https://ars.mitradio.com:8000/radio.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RADIOQU BOGOR MW / AM 
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RADIOQU BOGOR MW / AM
 https://ssg.streamingmurah.com:8398/stream
-
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RRI PRO 1 BOGOR MW / AM 
-http://stream-node2.rri.co.id/streaming/19/9319/rribogorpro1.mp3
 
 #EXTINF:-1 group-title="Mix Jambi" tvg-logo="",Radio Dradio Jambi
 https://i.klikhost.com/8132/;
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Gajahmada Semarang
-https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Gajahmada Semarang
+https://server.radioimeldafm.co.id/radio/8040/gajahmadafm
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",J FM Jogja
 https://stream.tujuhcahaya.com/radio/8030/radio.mp3
@@ -672,7 +639,7 @@ https://sc.dnafm.net/listen/dnafm/live
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio R-lisa FM Jepara
 https://a4.siar.us/radio/8360/radio.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",SWADESI JEPARA 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",SWADESI JEPARA
 https://stream.swadesifm.com/radio/8030/radio.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",SUARA JOMBANG
@@ -692,9 +659,6 @@ https://r5.siar.us:1057/andikafm
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",RRI PRO 1 KEDIRI
 https://stream-node1.rri.co.id/streaming/20/9220/rrikediripro1.mp3
-
-#EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Kharisma FM Pare Kediri
-https://proxy.rctiplus.com/?name=http://stream.kharismafm.com:9550/kharismafm
 
 #EXTINF:-1 group-title="Mix Lampung" tvg-logo="",Radio Maskara Jelita FM Lampung
 https://stream1.bskmedia.net/listen/jaringan_lampung/maskara
@@ -735,7 +699,7 @@ https://play-93fm.madiunkota.go.id/source
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Polaris Magelang
 https://i.klikhost.com:9608/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",GOLDEN HITS MAGELANG 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",GOLDEN HITS MAGELANG
 https://i.klikhost.com/9134/stream
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Radio Sugesti FM Magetan
@@ -858,10 +822,7 @@ https://c4.siar.us:8950/stream
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio PAS FM Pati
 http://45.64.97.82:8886/;
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",PAS FM PATI 
-https://ssg.streamingmurah.com:8886/mp3
-
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",LPPL Radio Kota Batik Pekalongan 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",LPPL Radio Kota Batik Pekalongan
 https://studio1.indostreamers.com:8010/stream/1/
 
 #EXTINF:-1 group-title="Mix Kalimantan Barat" tvg-logo="",Radio Sonora Pontianak
@@ -888,7 +849,7 @@ https://stream-node1.rri.co.id/streaming/41/9141/rrisambaspro1.mp3
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PRO Purwakarta
 https://ig.idstreamer.com:8020/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO POLARIS PURWODADI 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO POLARIS PURWODADI
 https://i.klikhost.com/8160/stream
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio SBS Purwokerto
@@ -933,7 +894,7 @@ https://stream.pasopatiradio.com/kebumenfm
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Suara Salatiga FM Salatiga
 https://icecast.salatiga.go.id:8443/stream.ogg
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO ZENITH SALATIGA 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO ZENITH SALATIGA
 https://i.klikhost.com/9616/stream
 
 #EXTINF:-1 group-title="Mix Kalimantan Timur" tvg-logo="",RRI PRO 1 Samarinda MW / AM
@@ -941,9 +902,6 @@ https://stream-node1.rri.co.id/streaming/16/9116/rrisamarindapro1.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio C Semarang
 http://mettaswara.com:8700/cradio
-
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Gajahmada Semarang
-https://server.radioimeldafm.co.id/radio/8040/gajahmadafm
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Fit Semarang
 https://stream-ssl.arenastreaming.com:8002/fit_semarang
@@ -966,25 +924,25 @@ https://server.radioimeldafm.co.id/listen/imeldafm/imeldafm
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Mutiara Qur an AM Semarang
 https://radioislamindonesia.com/mutiaraquran.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",YASIKA SEMARANG 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",YASIKA SEMARANG
 https://i.klikhost.com/9606/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",POP SEMARANG 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",POP SEMARANG
 https://i.klikhost.com/9612/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 1 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 1
 https://stream-node0.rri.co.id/streaming/16/9016/rrisemarangpro1.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio MNC Trijaya FM Semarang 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio MNC Trijaya FM Semarang
 https://proxy.rctiplus.com/?name=http://202.147.199.101:8000/;stream.nsv
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Elshinta Semarang 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Elshinta Semarang
 https://stream-ssl.arenastreaming.com:8025/semarang
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Idola Semarang 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Idola Semarang
 https://livestreaming.radioidola.com/live.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 2 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RRI Semarang PRO 2
 https://stream-node0.rri.co.id/streaming/16/9016/rrisemarangpro2.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio Solo FM Surakarta
@@ -1093,7 +1051,7 @@ https://streaming.classynetradio.com/listen/classy_netradio_indonesia/classyUHD
 https://azuracast.suzananet.com/listen/ebs_fm/radio
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Radio Merdeka FM Surabaya
-https://azuracast.suzananet.com/listen/merdeka_fm/radio
+https://streaming.merdekafm.com:8020/;stream.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Radio Sritanjung FM Banyuwangi Surabaya
 https://a3.alhastream.com:5115/radio
@@ -1108,7 +1066,7 @@ https://svara-stream.radioddns.net/voks_surabaya
 https://wz.mari.co.id:1936/noice_genfmsby/gensbyic.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Radio Jeje Surabaya
-https://i.klikhost.com:8026/;
+https://i.klikhost.com:8026/stream
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",Radio Wijaya FM FM Surabaya
 http://wijayafm.onlivestreaming.net:9880/stream?
@@ -1134,17 +1092,11 @@ https://radiocast.my.id/proxy/prameswarafm/stream
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",PAS FM SURABAYA
 https://passfm-radio.wow.net.id/stream
 
-#EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",JEJE Surabaya
-https://i.klikhost.com:8026/stream
-
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",EBS Surabaya
 https://streaming.suzanafm.com:8100/;stream.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",PERMATA SIDOARJO Surabaya
 https://audiostreamserver.indonesiastreaming.com/permatafm
-
-#EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",MERDEKA FM Surabaya
-https://streaming.merdekafm.com:8020/;stream.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",KOTA FM Surabaya
 https://svara-stream.radioddns.net/surabaya_kotafm_
@@ -1188,9 +1140,6 @@ https://azuracast.suzananet.com:8010/stream/1/
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",M RADIO Surabaya
 https://c4.siar.us:8026/stream
 
-#EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",RRI PRO 2 SURABAYA
-https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro1.mp3
-
 #EXTINF:-1 group-title="Mix Jawa Timur" tvg-logo="",SHE Surabaya
 https://a3.siar.us/listen/sheradio/stream
 
@@ -1224,13 +1173,13 @@ https://i.klikhost.com/9032/;
 #EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",Radio JCC FM Wonosobo
 https://ssg.streamingmurah.com:9494/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO MANGGALA WONOSOBO 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO MANGGALA WONOSOBO
 https://stream.zeno.fm/qlqif2557bouv
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PESONA WONOSOBO 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PESONA WONOSOBO
 https://i.klikhost.com/8234/stream
 
-#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PURNAMASIDI WONOSOBO 
+#EXTINF:-1 group-title="Mix Jawa Tengah" tvg-logo="",RADIO PURNAMASIDI WONOSOBO
 https://ssg.streamingmurah.com:8084/stream
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Sonora Jogja
@@ -1263,7 +1212,7 @@ https://r5.siar.us:8711/stream
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Retjo Buntung Jogja
 https://ssg.streamingmurah.com:9940/stream
 
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Geronimo Jogja
+#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Geronimo Yogyakarta
 https://ig.idstreamer.com:8090/live
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",Radio Balai Budaya Minomartani FM Jogja
@@ -1283,9 +1232,6 @@ https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro2.mp3
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO PETRA Yogyakarta
 https://petrafmjogja.ddns.net:8888/stream.aac
-
-#EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO GERONIMO Yogyakarta
-https://ig.idstreamer.com:8090//live
 
 #EXTINF:-1 group-title="Mix DI Yogyakarta" tvg-logo="",RADIO LOVE JOGJA
 https://ssg.streamingmurah.com:8143/stream
@@ -1322,11 +1268,18 @@ https://studio1.indostreamers.com:8014/stream/1/
 
 #EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Semarang
 https://stream.radiojar.com/fr9zqhv80k8uv
+
 #EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Jogja
 https://stream.radiojar.com/hnf2cbv80k8uv
+
 #EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Makassar
 https://stream.radiojar.com/seqmzfeu5k8uv
+
 #EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Banjarmasin
 https://stream.radiojar.com/qfqd2aw80k8uv
+
 #EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Medan
 https://stream.radiojar.com/hkuevehswk8uv
+
+#EXTINF:-1 group-title="Group Radio iSWARA" tvg-logo="",iSWARA Surabaya
+https://stream.radiojar.com/yg8ne2v80k8uv
