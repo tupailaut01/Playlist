@@ -162,12 +162,6 @@ https://maestro.skyline.net.id/radio.maestro
 #EXTINF:-1 group-title="Radio Bandung" tvg-logo="",Radio FAJRI BANDUNG
 https://ars.mitradio.com:8020/radio.mp3
 
-#EXTINF:-1 group-title="Radio Bandung" tvg-logo="",Radio PASUNDAN Bandung
-http://stream.pasopatiradio.com/pasundan
-
-#EXTINF:-1 group-title="Radio Bandung" tvg-logo="",Radio KHARISMA Bandung
-https://ssg.streamingmurah.com:8342/;
-
 #EXTINF:-1 group-title="Radio Bandung" tvg-logo="",Radio MAYA FM Bandung
 https://svara-stream.radioddns.net/bandung_mayafm_mono
 
@@ -207,20 +201,17 @@ https://stream.yao.biz.id/galuhfm
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Suara Salira Tasikmalaya
 https://live.suarasalira.com/listen/suarasalira/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",STYLE TASIKMALAYA Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio STYLE TASIKMALAYA
 https://stream.stylefmtasik.com:9460/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",RAMA FM BANDUNG
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio RAMA FM BANDUNG
 https://i.klikhost.com/8330/;
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio URBAN Bandung
 https://a1.siar.us/listen/urbanradio/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio MUARA SUBANG Bandung
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio MUARA SUBANG 
 https://ssg.streamingmurah.com:8008/;
-
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio MIX FM CIMAHI Bandung
-https://stream.929mixradio.com/live
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio SALAM SUKABUMI 
 https://ars.mitradio.com:8040/radio.mp3
@@ -276,19 +267,19 @@ https://ssg.streamingmurah.com:8398/stream
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PRO Purwakarta
 https://ig.idstreamer.com:8020/stream
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",PISS CIAMIS Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PISS CIAMIS 
 https://svara-stream.radioddns.net/ciamis_pissfm_stereo
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",PITALOKA CIAMIS Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio PITALOKA CIAMIS 
 https://stream.pasopatiradio.com/pitaloka
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Actari FM Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Actari FM Ciamis
 https://svara-stream.radioddns.net/ciamis_actarifm_mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Jas FM Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Jas FM Banjarpatroman
 https://stream.ganisrafi.my.id/jasfmbanjar.mp3
 
-#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Ris FM Hebring Lah Jawa Barat - Priangan Timur
+#EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Ris FM Hebring Lah Pangandaran
 https://stream.risfmpangandaran.com/listen/ris_fm_pangandaran/radio.mp3
 
 #EXTINF:-1 group-title="Mix Jawa Barat" tvg-logo="",Radio Jusyan Sumedang
